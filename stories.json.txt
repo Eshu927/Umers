@@ -1,0 +1,29 @@
+{
+  "live_url": "https://youtube.com/@paulinterior621?si=WiEgBMiJcTYjl-eZ",
+  "stories": {
+    "1": {
+      "title": "BEFORE / AFTER",
+      "image": "https://paulinterior.in/Img1.jpg"
+    },
+    "2": {
+      "title": "LASER CNC",
+      "image": "https://paulinterior.in/Img10.jpg"
+    },
+    "3": {
+      "title": "GLASS STAIRS",
+      "image": "https://paulinterior.in/Img11.jpg"
+    },
+    "4": {
+      "title": "PVC CEILING",
+      "image": "https://paulinterior.in/Img12.jpg"
+    },
+    "5": {
+      "title": "MODULAR KITCHEN",
+      "image": "https://paulinterior.in/Img13.jpg"
+    },
+    "6": {
+      "title": "ALUMINIUM DOORS",
+      "image": "https://paulinterior.in/Img14.jpg"
+    }
+  }
+}
