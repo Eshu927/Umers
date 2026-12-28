@@ -2,9 +2,9 @@
   "live_url": "https://youtube.com/@paulinterior621?si=WiEgBMiJcTYjl-eZ",
   "stories": {
     "1": {
-      "type": "video",
+      "type": "image",
       "title": "BEFORE / AFTER",
-      "image": "https://paulinterior.in/Img1.jpg",
+      "image": "https://raw.githubusercontent.com/Eshu927/Umers/main/stories/story_1_1798467319950.jpg",
       "video": "https://raw.githubusercontent.com/Eshu927/Umers/main/stories/story_1_1798467221737.mp4"
     },
     "2": {
